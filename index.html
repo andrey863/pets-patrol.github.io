@@ -216,7 +216,7 @@
                     <span class="px-3 py-1 rounded-full bg-teal-800 text-teal-200 font-bold text-xs uppercase tracking-wider">Унікальна послуга в районі</span>
                     <h2 class="text-3xl sm:text-4xl font-black mt-4 mb-6">Зоо-готель Pets Patrol: їдьте у справах зі спокійним серцем</h2>
                     <p class="text-teal-100 text-lg mb-8 leading-relaxed">
-                        Потрібно поїхати з міста, а улюбленця ні на кого залишити? У Подільському районі більше не потрібно шукати випадкових знайомих. Ми приймаємо собак, котів, гризунів та птахів!
+                        Потрібно поїхати з міста, а улюбленця ні на кого залишити? У Подільському районі більше не потрібно шукати випадкових знайомих. Ми приймаємо собак та котів!
                     </p>
 
                     <div class="space-y-4">
@@ -254,8 +254,6 @@
                                 <option value="250">Великий кіт (250 грн / доба)</option>
                                 <option value="250">Собака малий / середній (250 грн / доба)</option>
                                 <option value="300">Собака великий (300 грн / доба)</option>
-                                <option value="150">Гризун — хом’як, морська свинка, кролик (150 грн / доба)</option>
-                                <option value="150">Пташка — папуга, канарка, амадин (150 грн / доба)</option>
                             </select>
                         </div>
 
@@ -288,7 +286,7 @@
                     <div>
                         <span class="text-orange-400 font-extrabold uppercase tracking-wider text-xs">Каталог розміщення</span>
                         <h3 class="text-2xl sm:text-3xl font-black text-white mt-1">Кого приймає готель Pets Patrol</h3>
-                        <p class="text-teal-200 text-sm mt-1">Окремі умови догляду для собак, котів, гризунів та птахів.</p>
+                        <p class="text-teal-200 text-sm mt-1">Окремі умови догляду для собак та котів.</p>
                     </div>
 
                     <!-- Фільтри каталогу готелю -->
@@ -296,12 +294,10 @@
                         <button onclick="filterHotelCatalog('all', event)" class="hotel-filter-btn active px-4 py-2 rounded-xl font-bold text-xs sm:text-sm bg-orange-500 text-white shadow-sm transition">Усі</button>
                         <button onclick="filterHotelCatalog('dog', event)" class="hotel-filter-btn px-4 py-2 rounded-xl font-bold text-xs sm:text-sm text-teal-100 hover:text-white transition">Собаки</button>
                         <button onclick="filterHotelCatalog('cat', event)" class="hotel-filter-btn px-4 py-2 rounded-xl font-bold text-xs sm:text-sm text-teal-100 hover:text-white transition">Коти</button>
-                        <button onclick="filterHotelCatalog('rodent', event)" class="hotel-filter-btn px-4 py-2 rounded-xl font-bold text-xs sm:text-sm text-teal-100 hover:text-white transition">Гризуни</button>
-                        <button onclick="filterHotelCatalog('bird', event)" class="hotel-filter-btn px-4 py-2 rounded-xl font-bold text-xs sm:text-sm text-teal-100 hover:text-white transition">Пташки</button>
                     </div>
                 </div>
 
-                <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-6" id="hotel-catalog-grid">
+                <div class="grid md:grid-cols-2 gap-6 max-w-4xl mx-auto" id="hotel-catalog-grid">
                     <!-- Собаки -->
                     <div class="hotel-item bg-teal-950/60 border border-teal-800 rounded-3xl overflow-hidden flex flex-col justify-between hover:border-orange-400/70 transition" data-category="dog">
                         <div>
@@ -318,12 +314,12 @@
                             </div>
                         </div>
                         <div class="px-5 pb-5">
-                            <button onclick="selectHotelRateAndScroll('350')" class="w-full py-2.5 rounded-xl bg-teal-800 hover:bg-orange-500 text-white font-bold text-sm transition">
+                            <button onclick="selectHotelRateAndScroll('250')" class="w-full py-2.5 rounded-xl bg-teal-800 hover:bg-orange-500 text-white font-bold text-sm transition">
                                 Обрати номер для собаки
                             </button>
                         </div>
                     </div>
-
+                
                     <!-- Коти -->
                     <div class="hotel-item bg-teal-950/60 border border-teal-800 rounded-3xl overflow-hidden flex flex-col justify-between hover:border-orange-400/70 transition" data-category="cat">
                         <div>
@@ -340,52 +336,8 @@
                             </div>
                         </div>
                         <div class="px-5 pb-5">
-                            <button onclick="selectHotelRateAndScroll('250')" class="w-full py-2.5 rounded-xl bg-teal-800 hover:bg-orange-500 text-white font-bold text-sm transition">
+                            <button onclick="selectHotelRateAndScroll('200')" class="w-full py-2.5 rounded-xl bg-teal-800 hover:bg-orange-500 text-white font-bold text-sm transition">
                                 Обрати номер для кота
-                            </button>
-                        </div>
-                    </div>
-
-                    <!-- Гризуни -->
-                    <div class="hotel-item bg-teal-950/60 border border-teal-800 rounded-3xl overflow-hidden flex flex-col justify-between hover:border-orange-400/70 transition" data-category="rodent">
-                        <div>
-                            <div class="relative h-48 overflow-hidden">
-                                <img src="https://images.unsplash.com/photo-1425082661705-1834bfd09dca?auto=format&fit=crop&w=800&q=80" alt="Гризуни в готелі" class="w-full h-full object-cover">
-                                <span class="absolute top-3 left-3 px-3 py-1 rounded-full bg-amber-500 text-slate-900 text-xs font-bold">Гризуни</span>
-                            </div>
-                            <div class="p-5">
-                                <h4 class="text-xl font-black text-white mb-2">Гризуни та кролики</h4>
-                                <p class="text-teal-200 text-xs leading-relaxed mb-4">
-                                    Для хом’яків, морських свинок, шиншил і декоративних кроликів. Стабільний температурний режим, сіно, свіжа вода та дбайливий догляд.
-                                </p>
-                                <div class="text-sm font-extrabold text-orange-300 mb-4">150 грн / доба</div>
-                            </div>
-                        </div>
-                        <div class="px-5 pb-5">
-                            <button onclick="selectHotelRateAndScroll('150')" class="w-full py-2.5 rounded-xl bg-teal-800 hover:bg-orange-500 text-white font-bold text-sm transition">
-                                Обрати місце для гризуна
-                            </button>
-                        </div>
-                    </div>
-
-                    <!-- Пташки -->
-                    <div class="hotel-item bg-teal-950/60 border border-teal-800 rounded-3xl overflow-hidden flex flex-col justify-between hover:border-orange-400/70 transition" data-category="bird">
-                        <div>
-                            <div class="relative h-48 overflow-hidden">
-                                <img src="https://images.unsplash.com/photo-1552728089-57bdde30beb3?auto=format&fit=crop&w=800&q=80" alt="Пташки в готелі" class="w-full h-full object-cover">
-                                <span class="absolute top-3 left-3 px-3 py-1 rounded-full bg-sky-500 text-white text-xs font-bold">Пташки</span>
-                            </div>
-                            <div class="p-5">
-                                <h4 class="text-xl font-black text-white mb-2">Пташки</h4>
-                                <p class="text-teal-200 text-xs leading-relaxed mb-4">
-                                    Для папуг, канарок та інших пернатих. Захист від протягів і різких звуків, збалансований зерновий корм, фрукти та чиста вода щодня.
-                                </p>
-                                <div class="text-sm font-extrabold text-orange-300 mb-4">150 грн / доба</div>
-                            </div>
-                        </div>
-                        <div class="px-5 pb-5">
-                            <button onclick="selectHotelRateAndScroll('150')" class="w-full py-2.5 rounded-xl bg-teal-800 hover:bg-orange-500 text-white font-bold text-sm transition">
-                                Обрати місце для пташки
                             </button>
                         </div>
                     </div>
